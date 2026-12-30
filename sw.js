@@ -1,7 +1,7 @@
 // Cache the app shell so it opens with no signal (audio lives in IndexedDB, not here).
 // Cache-first: a launch never waits on the network, so one bar of signal opens as fast as airplane mode.
 // Each launch refreshes the cache in the background, so a new deploy shows up on the launch after.
-const V = 'rinkdeck-v34';
+const V = 'rinkdeck-v35';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 // iOS Safari refuses to open a page whose service-worker response is marked "redirected" (e.g. one that went
 // through a proxy login hop), so a cold offline launch would fail. Re-wrap such a response as a plain one.
